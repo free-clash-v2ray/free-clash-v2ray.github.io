@@ -1,4 +1,4 @@
-# Free Clash V2ray | 12月2日19.3M/S|免费Clash节点/Shadowrocket节点/Singbox节点/SSR节点/V2ray节点订阅节点  更新时间 2026-12-02 10:17:00
+# Free Clash V2ray | 12月9日18.2M/S|免费SSR节点/Clash节点/Singbox节点/Shadowrocket节点/V2ray节点订阅节点  更新时间 2026-12-09 11:56:42
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://free-clash-v2ray.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://free-clash-v2ray.github.io/uploads/2026/12/0-20261202.yaml
-- https://free-clash-v2ray.github.io/uploads/2026/12/1-20261202.yaml
-- https://free-clash-v2ray.github.io/uploads/2026/12/2-20261202.yaml
-- https://free-clash-v2ray.github.io/uploads/2026/12/3-20261202.yaml
-- https://free-clash-v2ray.github.io/uploads/2026/12/4-20261202.yaml
+- https://free-clash-v2ray.github.io/uploads/2026/12/0-20261209.yaml
+- https://free-clash-v2ray.github.io/uploads/2026/12/1-20261209.yaml
+- https://free-clash-v2ray.github.io/uploads/2026/12/2-20261209.yaml
+- https://free-clash-v2ray.github.io/uploads/2026/12/3-20261209.yaml
+- https://free-clash-v2ray.github.io/uploads/2026/12/4-20261209.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://free-clash-v2ray.github.io/uploads/2026/12/0-20261202.txt
-- https://free-clash-v2ray.github.io/uploads/2026/12/1-20261202.txt
-- https://free-clash-v2ray.github.io/uploads/2026/12/2-20261202.txt
-- https://free-clash-v2ray.github.io/uploads/2026/12/3-20261202.txt
-- https://free-clash-v2ray.github.io/uploads/2026/12/4-20261202.txt
+- https://free-clash-v2ray.github.io/uploads/2026/12/0-20261209.txt
+- https://free-clash-v2ray.github.io/uploads/2026/12/1-20261209.txt
+- https://free-clash-v2ray.github.io/uploads/2026/12/2-20261209.txt
+- https://free-clash-v2ray.github.io/uploads/2026/12/3-20261209.txt
+- https://free-clash-v2ray.github.io/uploads/2026/12/4-20261209.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://free-clash-v2ray.github.io/uploads/2026/12/20261202.json
+- https://free-clash-v2ray.github.io/uploads/2026/12/20261209.json
 
 ## 更多Clash节点订阅 ：
 
